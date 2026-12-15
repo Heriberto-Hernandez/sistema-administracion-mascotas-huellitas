@@ -5,15 +5,12 @@
         public int idVeterinario { get; set; }
         public string nombre { get; set; } = string.Empty;
         public string especialidad { get; set; } = string.Empty;
-        public string? numCedula { get; set; }
+        public string numCedula { get; set; } = string.Empty;
 
         public Veterinario() { }
 
         // Para insertar un nuevo registro (el ID lo genera la BD con AUTO_INCREMENT)
-        public Veterinario(
-            string nombre,
-            string especialidad,
-            string? numCedula = null)
+        public Veterinario(string nombre, string especialidad, string numCedula)
         {
             this.nombre = nombre;
             this.especialidad = especialidad;
@@ -21,11 +18,7 @@
         }
 
         // Para cargar un registro existente desde la BD
-        public Veterinario(
-            int idVeterinario,
-            string nombre,
-            string especialidad,
-            string? numCedula = null)
+        public Veterinario(int idVeterinario, string nombre, string especialidad, string numCedula)
         {
             this.idVeterinario = idVeterinario;
             this.nombre = nombre;

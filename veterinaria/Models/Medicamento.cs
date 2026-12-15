@@ -2,35 +2,28 @@
 {
     public class Medicamento
     {
-        public int IdMedicamento { get; set; }
-        public string? Nombre { get; set; }
-        public string? Presentacion { get; set; }
-        public int? Stock { get; set; }
+        public int idMedicamento { get; set; }
+        public string nombre { get; set; }
+        public string presentacion { get; set; }
+        public int stock { get; set; }
 
         public Medicamento() { }
 
-        // Para crear un medicamento nuevo (sin IdMedicamento)
-        public Medicamento(
-            string? nombre = null,
-            string? presentacion = null,
-            int? stock = null)
+        // Para crear un medicamento nuevo (sin idMedicamento)
+        public Medicamento(string nombre, string presentacion, int stock)
         {
-            this.Nombre = nombre;
-            this.Presentacion = presentacion;
-            this.Stock = stock;
+            this.nombre = nombre;
+            this.presentacion = presentacion;
+            this.stock = stock;
         }
 
-        // Para leer/cargar un medicamento existente (con IdMedicamento)
-        public Medicamento(
-            int idMedicamento,
-            string? nombre = null,
-            string? presentacion = null,
-            int? stock = null)
+        // Para leer/cargar un medicamento existente (con idMedicamento)
+        public Medicamento(int idMedicamento, string nombre, string presentacion, int stock)
         {
-            this.IdMedicamento = idMedicamento;
-            this.Nombre = nombre;
-            this.Presentacion = presentacion;
-            this.Stock = stock;
+            this.idMedicamento = idMedicamento;
+            this.nombre = nombre;
+            this.presentacion = presentacion;
+            this.stock = stock;
         }
     }
 }

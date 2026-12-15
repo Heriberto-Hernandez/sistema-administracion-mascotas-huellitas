@@ -1,25 +1,28 @@
 ﻿using System;
-using System.Collections.Generic;
-using System.Text;
 
 namespace veterinaria.Models
 {
     public class Vacuna
     {
-        public int IdVacuna { get; set; }
-        public string? Nombre { get; set; }
-        public string? Enfermedad { get; set; }
+        public int idVacuna { get; set; }
+        public string nombre { get; set; }
+        public string enfermedad { get; set; }
 
         public Vacuna() { }
 
-        public Vacuna(
-            int idVacuna,
-            string? nombre = null,
-            string? enfermedad = null)
+        // Para registrar una vacuna nueva (sin idVacuna)
+        public Vacuna(string nombre, string enfermedad)
         {
-            IdVacuna = idVacuna;
-            Nombre = nombre;
-            Enfermedad = enfermedad;
+            this.nombre = nombre;
+            this.enfermedad = enfermedad;
+        }
+
+        // Para leer/cargar una vacuna existente (con idVacuna)
+        public Vacuna(int idVacuna, string nombre, string enfermedad)
+        {
+            this.idVacuna = idVacuna;
+            this.nombre = nombre;
+            this.enfermedad = enfermedad;
         }
     }
 }
